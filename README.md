@@ -1,6 +1,6 @@
 # Guilherme Carvalho
 
-**`Backend Developer`**
+**`Software Developer`**
 <section>
   https://guilhcarvalho.github.io/
 </section>
